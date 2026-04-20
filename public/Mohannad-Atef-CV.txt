@@ -1,0 +1,35 @@
+Mohannad Atef - CV
+==================
+
+Role:
+Full-Stack Web Developer (MERN Stack / Next.js)
+
+Status:
+Final-year Software Engineering student
+
+Location:
+Istanbul, Turkey
+
+Focus:
+Building scalable, interactive, and user-centric applications
+
+Contact:
+- Email: atef123mohannad@gmail.com
+- Phone: +905525639629
+
+Skills:
+- Languages: JavaScript, TypeScript, Python
+- Frontend: React, Next.js, Tailwind CSS, HTML5, CSS3
+- Backend: Node.js, Express.js
+- Databases: MongoDB, SQL
+- Tools: Git, GitHub, Vite, Socket.io, Cloudinary, Multer, Mongoose, JWT, bcrypt
+
+Projects:
+1) Meal Restaurant (MERN)
+   - JWT auth, CRUD operations, image uploads, MongoDB backend
+2) Social Media App (MERN + Socket.io)
+   - Real-time notifications, Cloudinary uploads, cursor-based pagination
+3) RadioFM (Next.js + MongoDB)
+   - SSR, SEO optimization, schedule management
+
+This file can be replaced with your PDF CV while keeping the same filename path.
